@@ -1,12 +1,17 @@
-<a href="https://navya-thomas-portfolio.vercel.app/"><img src="assets/hero.svg" width="100%" alt="Navya Thomas, AI engineer and designer. A cat sits on a hill beside a lit cottage, watching the sun set over the sea."></a>
+<a href="https://navya-thomas-portfolio.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Navya Thomas, AI engineer and designer. A cat sits on a hill beside a lit cottage, watching the sun set over the sea."></a>
 
-[Portfolio](https://navya-thomas-portfolio.vercel.app/) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/-navya-thomas) &nbsp;&nbsp; [Resume](https://drive.google.com/file/d/1lN-QCoKFJ5F48VxB75Y1YnRQvPd9eK_R/view?usp=sharing) &nbsp;&nbsp; [Email](mailto:navyathomas1801@gmail.com)
+<p>
+<a href="https://navya-thomas-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/-navya-thomas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="https://drive.google.com/file/d/1lN-QCoKFJ5F48VxB75Y1YnRQvPd9eK_R/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-resume-dark.svg"><img src="assets/link-resume-light.svg" alt="Resume"></picture></a>
+<a href="mailto:navyathomas1801@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email"></picture></a>
+</p>
 
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-about-dark.svg"><img src="assets/heading-about-light.svg" alt="About"></picture>
 
-I'm a Computer Science student in Bengaluru, specialising in AI. I love bringing ideas to life with code, a little creativity, and an eye for design. I graduate in 2027 and I'm open to internships.
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/about-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/about-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="I'm a Computer Science student in Bengaluru, specialising in AI. I love bringing ideas to life with code, a little creativity, and an eye for design. I graduate in 2027 and I'm open to internships."></picture>
 
 <br>
 
@@ -21,23 +26,10 @@ I'm a Computer Science student in Bengaluru, specialising in AI. I love bringing
 <a href="https://www.behance.net/gallery/233751529/UIUX-design"><img src="assets/project-neko.webp" width="420" alt="NekoAnkh Café: brand and website for a cat café"></a>
 </p>
 
-LawLight and Adopt Us were made with Aishwarya Patil.
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/credit-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/credit-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="100%" alt="LawLight and Adopt Us were made with Aishwarya Patil."></picture>
 
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-experience-dark.svg"><img src="assets/heading-experience-light.svg" alt="Experience"></picture>
 
-**Marlabs**, Software Engineering Intern<br>
-June to August 2026
-
-**Indian Air Force, Eklavya AR/VR**, Student Developer<br>
-May to June 2026
-
-**Admere**, Graphic Designer Intern<br>
-June to September 2022
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-art-dark.svg"><img src="assets/heading-art-light.svg" alt="Art"></picture>
-
-<a href="https://navya-thomas-portfolio.vercel.app/#adventure"><img src="assets/art.webp" width="100%" alt="Four of my artworks: a kitten hugging a mango, a lioness painted on glass, an otter holding a fish, and a stained-glass banner with a golden sun"></a>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/experience-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/experience-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img src="assets/experience-light.svg" width="100%" alt="Marlabs, Software Engineering Intern, June to August 2026. Indian Air Force, Student Developer, Eklavya AR/VR, May to June 2026. Admere, Graphic Designer Intern, June to September 2022."></picture>
