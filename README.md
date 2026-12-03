@@ -11,7 +11,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-about-dark.svg"><img src="assets/heading-about-light.svg" alt="About"></picture>
 
-<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/about-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/about-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="I'm a Computer Science student in Bengaluru, specialising in AI. I love bringing ideas to life with code, a little creativity, and an eye for design. I graduate in 2027 and I'm open to internships."></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/intro-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/intro-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img src="assets/intro-light.svg" width="100%" alt="I like working where technology meets creativity. I love bringing ideas to life with code and an eye for design, from AI apps to 3D worlds. I'm drawn to ideas that solve real problems and make people's lives easier."></picture>
 
 <br>
 
