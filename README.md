@@ -18,12 +18,12 @@
 <picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/title-projects-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/title-projects-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/title-projects-dark.svg"><img src="assets/title-projects-light.svg" width="100%" alt="Projects"></picture>
 
 <p>
-<a href="https://navya-thomas-portfolio.vercel.app/#work"><img src="assets/project-iaf.webp" width="420" alt="IAF VR Cockpit: 3D cockpit for an Air Force simulator"></a>
-<a href="https://navya-thomas-portfolio.vercel.app/#work"><img src="assets/project-course.webp" width="420" alt="Course Credit App: course planning inside ChatGPT"></a>
-<a href="https://drive.google.com/file/d/1yIWCTnFK8UENFM3Vf-1AOr8oa_ivq3j5/view?usp=drive_link"><img src="assets/project-lawlight.webp" width="420" alt="LawLight: legal documents in plain English"></a>
-<a href="https://intelli-note-ai-gamma.vercel.app/"><img src="assets/project-intellinote.webp" width="420" alt="IntelliNote AI: turns study material into flashcards"></a>
-<a href="https://drive.google.com/file/d/1x3olhmoXWfxirsjg63tqAsHVZbQDGLfF/view?usp=drive_link"><img src="assets/project-adopt.webp" width="420" alt="Adopt Us: a pet adoption system"></a>
-<a href="https://www.behance.net/gallery/233751529/UIUX-design"><img src="assets/project-neko.webp" width="420" alt="NekoAnkh Café: brand and website for a cat café"></a>
+<a href="https://navya-thomas-portfolio.vercel.app/#work"><picture><source media="(max-width: 640px)" srcset="assets/project-iaf-phone.webp"><img src="assets/project-iaf.webp" width="49%" alt="IAF VR Cockpit: 3D cockpit for an Air Force simulator"></picture></a>
+<a href="https://navya-thomas-portfolio.vercel.app/#work"><picture><source media="(max-width: 640px)" srcset="assets/project-course-phone.webp"><img src="assets/project-course.webp" width="49%" alt="Course Credit App: course planning inside ChatGPT"></picture></a>
+<a href="https://drive.google.com/file/d/1yIWCTnFK8UENFM3Vf-1AOr8oa_ivq3j5/view?usp=drive_link"><picture><source media="(max-width: 640px)" srcset="assets/project-lawlight-phone.webp"><img src="assets/project-lawlight.webp" width="49%" alt="LawLight: legal documents in plain English"></picture></a>
+<a href="https://intelli-note-ai-gamma.vercel.app/"><picture><source media="(max-width: 640px)" srcset="assets/project-intellinote-phone.webp"><img src="assets/project-intellinote.webp" width="49%" alt="IntelliNote AI: turns study material into flashcards"></picture></a>
+<a href="https://drive.google.com/file/d/1x3olhmoXWfxirsjg63tqAsHVZbQDGLfF/view?usp=drive_link"><picture><source media="(max-width: 640px)" srcset="assets/project-adopt-phone.webp"><img src="assets/project-adopt.webp" width="49%" alt="Adopt Us: a pet adoption system"></picture></a>
+<a href="https://www.behance.net/gallery/233751529/UIUX-design"><picture><source media="(max-width: 640px)" srcset="assets/project-neko-phone.webp"><img src="assets/project-neko.webp" width="49%" alt="NekoAnkh Café: brand and website for a cat café"></picture></a>
 </p>
 
 <picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/credit-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/credit-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="100%" alt="LawLight and Adopt Us were made with Aishwarya Patil."></picture>
