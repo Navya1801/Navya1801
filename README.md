@@ -9,13 +9,13 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-about-dark.svg"><img src="assets/heading-about-light.svg" alt="About"></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/title-about-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/title-about-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg"><img src="assets/title-about-light.svg" width="100%" alt="About"></picture>
 
-<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/intro-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/intro-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img src="assets/intro-light.svg" width="100%" alt="I like working where technology meets creativity. I love bringing ideas to life with code and an eye for design, from AI apps to 3D worlds. I'm drawn to ideas that solve real problems and make people's lives easier."></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/bio-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/bio-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/bio-dark.svg"><img src="assets/bio-light.svg" width="100%" alt="I'm Navya, bringing ideas to life through AI, full-stack development, and 3D design. I enjoy solving real problems, trying new tools, and finding inspiration in the little things."></picture>
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg"><img src="assets/heading-projects-light.svg" alt="Projects"></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/title-projects-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/title-projects-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/title-projects-dark.svg"><img src="assets/title-projects-light.svg" width="100%" alt="Projects"></picture>
 
 <p>
 <a href="https://navya-thomas-portfolio.vercel.app/#work"><img src="assets/project-iaf.webp" width="420" alt="IAF VR Cockpit: 3D cockpit for an Air Force simulator"></a>
@@ -30,6 +30,6 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-experience-dark.svg"><img src="assets/heading-experience-light.svg" alt="Experience"></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/title-experience-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/title-experience-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/title-experience-dark.svg"><img src="assets/title-experience-light.svg" width="100%" alt="Experience"></picture>
 
 <picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/experience-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/experience-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img src="assets/experience-light.svg" width="100%" alt="Marlabs, Software Engineering Intern, June to August 2026. Indian Air Force, Student Developer, Eklavya AR/VR, May to June 2026. Admere, Graphic Designer Intern, June to September 2022."></picture>
