@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 68" width="64" height="68" role="img" aria-label="Docker"><title>Docker</title><style>
+.o{stroke:#4A3530;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+.l{fill:none;stroke:#4A3530;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+.tw{animation:tw 3.6s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2}}
+.dr{animation:dr 26s ease-in-out infinite alternate}
+@keyframes dr{from{transform:translateX(-18px)}to{transform:translateX(34px)}}
+.st{animation:st 4.2s ease-in-out infinite}
+@keyframes st{0%{opacity:0;transform:translateY(10px)}45%{opacity:.85}100%{opacity:0;transform:translateY(-24px)}}
+.sw{transform-box:fill-box;transform-origin:50% 100%;animation:sw 5s ease-in-out infinite alternate}
+@keyframes sw{from{transform:rotate(-2.5deg)}to{transform:rotate(3deg)}}
+.hg{transform-box:fill-box;transform-origin:50% 0;animation:sw 6s ease-in-out infinite alternate}
+.bb{animation:bb 3.4s ease-in-out infinite}
+@keyframes bb{50%{transform:translateY(-7px)}}
+.gl{animation:gl 4s ease-in-out infinite}
+@keyframes gl{50%{opacity:.55}}
+.br{transform-box:fill-box;transform-origin:50% 100%;animation:br 4.4s ease-in-out infinite}
+@keyframes br{50%{transform:scale(1.012,1.025)}}
+.bk{transform-box:fill-box;transform-origin:center;animation:bk 5.5s infinite}
+@keyframes bk{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs></defs><path class="o" style="stroke-width:2.500" d="M4 26L7 7Q9 3 13 6L25 14H39L51 6Q55 3 57 7L60 26V50Q60 64 46 64H18Q4 64 4 50Z" fill="#B9DDBB"/><path transform="translate(18.500 27) scale(1.125)" d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z" fill="#4A3530"/></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 14" width="846" height="14" role="img" aria-label="divider"><title>divider</title><style>
+.o{stroke:#4A3530;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+.l{fill:none;stroke:#4A3530;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+.tw{animation:tw 3.6s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2}}
+.dr{animation:dr 26s ease-in-out infinite alternate}
+@keyframes dr{from{transform:translateX(-18px)}to{transform:translateX(34px)}}
+.st{animation:st 4.2s ease-in-out infinite}
+@keyframes st{0%{opacity:0;transform:translateY(10px)}45%{opacity:.85}100%{opacity:0;transform:translateY(-24px)}}
+.sw{transform-box:fill-box;transform-origin:50% 100%;animation:sw 5s ease-in-out infinite alternate}
+@keyframes sw{from{transform:rotate(-2.5deg)}to{transform:rotate(3deg)}}
+.hg{transform-box:fill-box;transform-origin:50% 0;animation:sw 6s ease-in-out infinite alternate}
+.bb{animation:bb 3.4s ease-in-out infinite}
+@keyframes bb{50%{transform:translateY(-7px)}}
+.gl{animation:gl 4s ease-in-out infinite}
+@keyframes gl{50%{opacity:.55}}
+.br{transform-box:fill-box;transform-origin:50% 100%;animation:br 4.4s ease-in-out infinite}
+@keyframes br{50%{transform:scale(1.012,1.025)}}
+.bk{transform-box:fill-box;transform-origin:center;animation:bk 5.5s infinite}
+@keyframes bk{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs></defs><path d="M4 7H842" stroke="#C99F8C" stroke-width="2.500" stroke-linecap="round" stroke-dasharray="9 10" opacity=".55"/></svg>
