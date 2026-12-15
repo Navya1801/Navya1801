@@ -22,13 +22,12 @@
 <a href="https://navya-thomas-portfolio.vercel.app/#work"><picture><source media="(max-width: 640px)" srcset="assets/project-course-phone.webp"><img src="assets/project-course.webp" width="49%" alt="Course Credit App: course planning inside ChatGPT"></picture></a>
 <a href="https://github.com/SR7D3V/StrikeHouseVR"><picture><source media="(max-width: 640px)" srcset="assets/project-strike-phone.webp"><img src="assets/project-strike.webp" width="49%" alt="Strike House VR: ten-pin bowling for Meta Quest 3"></picture></a>
 <a href="https://drive.google.com/file/d/1yIWCTnFK8UENFM3Vf-1AOr8oa_ivq3j5/view?usp=drive_link"><picture><source media="(max-width: 640px)" srcset="assets/project-lawlight-phone.webp"><img src="assets/project-lawlight.webp" width="49%" alt="LawLight: legal documents in plain English"></picture></a>
-<a href="https://intelli-note-ai-gamma.vercel.app/"><picture><source media="(max-width: 640px)" srcset="assets/project-intellinote-phone.webp"><img src="assets/project-intellinote.webp" width="49%" alt="IntelliNote AI: turns study material into flashcards"></picture></a>
-<a href="https://drive.google.com/file/d/1x3olhmoXWfxirsjg63tqAsHVZbQDGLfF/view?usp=drive_link"><picture><source media="(max-width: 640px)" srcset="assets/project-adopt-phone.webp"><img src="assets/project-adopt.webp" width="49%" alt="Adopt Us: a pet adoption system"></picture></a>
-<a href="https://case-closed-ai.vercel.app/"><picture><source media="(max-width: 640px)" srcset="assets/project-case-phone.webp"><img src="assets/project-case.webp" width="49%" alt="Case Closed AI: a detective game written by AI"></picture></a>
-<a href="https://www.behance.net/gallery/233751529/UIUX-design"><picture><source media="(max-width: 640px)" srcset="assets/project-neko-phone.webp"><img src="assets/project-neko.webp" width="49%" alt="NekoAnkh Café: brand and website for a cat café"></picture></a>
+<a href="https://github.com/Navya1801/internship-credit-agent"><picture><source media="(max-width: 640px)" srcset="assets/project-credit-phone.webp"><img src="assets/project-credit.webp" width="49%" alt="Internship Credit Review: checks offer terms and traces the evidence"></picture></a>
+<a href="https://github.com/Navya1801/PhishAgent"><picture><source media="(max-width: 640px)" srcset="assets/project-phish-phone.webp"><img src="assets/project-phish.webp" width="49%" alt="PhishAgent: read-only email risk triage"></picture></a>
+<a href="https://github.com/Niirav213/visual_memory"><picture><source media="(max-width: 640px)" srcset="assets/project-visual-phone.webp"><img src="assets/project-visual.webp" width="49%" alt="Visual Memory AI: find where everyday objects were last seen"></picture></a>
+<a href="https://github.com/Niirav213/Duolingo_for_ASL"><picture><source media="(max-width: 640px)" srcset="assets/project-sign-phone.webp"><img src="assets/project-sign.webp" width="49%" alt="SignLingo: learn signs with real-time feedback"></picture></a>
 </p>
-
-<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/credit-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/credit-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="100%" alt="LawLight and Adopt Us were made with Aishwarya Patil, Strike House VR with Swarnim Rai."></picture>
+<sub>LawLight was made with Aishwarya Patil, Strike House VR with Swarnim Rai, and PhishAgent with Aishwarya Patil and Nirav Parmar.</sub>
 
 <br>
 
