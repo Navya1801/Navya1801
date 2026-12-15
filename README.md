@@ -26,6 +26,8 @@
 <a href="https://github.com/Navya1801/PhishAgent"><picture><source media="(max-width: 640px)" srcset="assets/project-phish-phone.webp"><img src="assets/project-phish.webp" width="49%" alt="PhishAgent: read-only email risk triage"></picture></a>
 <a href="https://github.com/Niirav213/visual_memory"><picture><source media="(max-width: 640px)" srcset="assets/project-visual-phone.webp"><img src="assets/project-visual.webp" width="49%" alt="Visual Memory AI: find where everyday objects were last seen"></picture></a>
 <a href="https://github.com/Niirav213/Duolingo_for_ASL"><picture><source media="(max-width: 640px)" srcset="assets/project-sign-phone.webp"><img src="assets/project-sign.webp" width="49%" alt="SignLingo: learn signs with real-time feedback"></picture></a>
+<a href="https://case-closed-ai.vercel.app/"><picture><source media="(max-width: 640px)" srcset="assets/project-case-phone.webp"><img src="assets/project-case.webp" width="49%" alt="Case Closed AI: a detective game written by AI"></picture></a>
+<a href="https://www.behance.net/gallery/233751529/UIUX-design"><picture><source media="(max-width: 640px)" srcset="assets/project-neko-phone.webp"><img src="assets/project-neko.webp" width="49%" alt="NekoAnkh Café: brand and website for a cat café"></picture></a>
 </p>
 <sub>LawLight was made with Aishwarya Patil, Strike House VR with Swarnim Rai, and PhishAgent with Aishwarya Patil and Nirav Parmar.</sub>
 
